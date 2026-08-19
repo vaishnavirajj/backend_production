@@ -18,9 +18,8 @@ public class TransactionRequest {
     public Long getSenderId(){
         return senderId;
     }
-    public void setSenderName(Long senderId){
+    public void setSenderId(Long senderId){
         this.senderId=senderId;
-
     }
     public Long getReceiverId(){
     return receiverId;

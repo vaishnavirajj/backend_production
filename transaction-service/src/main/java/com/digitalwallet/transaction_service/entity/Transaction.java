@@ -69,7 +69,7 @@ public class Transaction {
         return receiverId;
     }
 
-    public void setReceiverId(long receiverId) {
+    public void setReceiverId(Long receiverId) {
         this.receiverId = receiverId;
     }
 
@@ -79,6 +79,14 @@ public class Transaction {
 
     public void setTimeStamp(LocalDateTime timeStamp) {
         this.timeStamp = timeStamp;
+    }
+
+    public Long getId() {
+        return id;
+    }
+
+    public void setId(Long id) {
+        this.id = id;
     }
 
     //Lifecycle callback to set default values before persist
@@ -103,4 +111,6 @@ public class Transaction {
                 ", status='" + status + '\'' +
                 '}';
     }
+
+
 }
